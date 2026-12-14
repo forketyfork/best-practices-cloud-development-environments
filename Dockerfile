@@ -32,7 +32,7 @@ RUN mkdir -p "/home/$SSH_USER/.ssh" \
   && chmod 600 "/home/$SSH_USER/.ssh/authorized_keys" \
   && chown "$SSH_USER":"$SSH_USER" "/home/$SSH_USER/.ssh/authorized_keys"
 
-USER "$SSH_USER"
+USER 1001:1001
 
 RUN git clone "$REPOSITORY"
 
